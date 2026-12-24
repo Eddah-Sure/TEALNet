@@ -6,7 +6,6 @@ TEAL maps a crystal structure to a scalar property (here the DFT formation energ
 
 <p align="center"><img src="docs/img/architecture.png" width="90%" alt="TEAL architecture"></p>
 
-> TEAL was called *AtomPropertyNet v3* in earlier drafts and notebooks. The code here is the `AtomPropertyNet v3` notebook cell reorganised into a package; it is numerically identical (see [Provenance](#provenance)), and checkpoints written by the notebook load unchanged.
 
 ## Results
 
