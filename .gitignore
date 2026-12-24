@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+# data, runs and caches are not versioned
+data/
+runs/
+*.pt
+*.pkl
+*.pkl.tmp
+# regenerated paper figures
+paper/figures/out/

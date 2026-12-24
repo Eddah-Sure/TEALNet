@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teal-crystal"
+version = "1.0.0"
+description = "TEAL: a label-agnostic Token, Edge, Angle and Lattice network for crystal property prediction"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+  { name = "E. K. Sure" },
+  { name = "X. Wu" },
+  { name = "Q. Qian" },
+]
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "torch>=2.0",
+  "spglib>=2.0",
+  "tqdm",
+]
+keywords = ["materials science", "crystal", "graph neural network", "formation energy", "Wyckoff", "space group"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Topic :: Scientific/Engineering :: Physics",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+predict = ["pymatgen>=2023.1"]
+figures = ["matplotlib>=3.6"]
+dev = ["pytest>=7", "pymatgen>=2023.1", "scipy", "matplotlib>=3.6"]
+
+[project.scripts]
+teal = "teal.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["teal*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use TEAL, please cite the accompanying manuscript."
+title: "TEAL: a label-agnostic token, edge, angle and lattice network for crystal formation-energy prediction"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/<your-username>/TEAL"
+authors:
+  - family-names: Sure
+    given-names: E. K.
+    affiliation: Shanghai University
+  - family-names: Wu
+    given-names: X.
+    affiliation: Shanghai University
+  - family-names: Qian
+    given-names: Q.
+    affiliation: Shanghai University
+preferred-citation:
+  type: article
+  title: "TEAL: a label-agnostic token, edge, angle and lattice network for crystal formation-energy prediction under random and time-ordered splits"
+  authors:
+    - family-names: Sure
+      given-names: E. K.
+    - family-names: Wu
+      given-names: X.
+    - family-names: Qian
+      given-names: Q.
+  status: preprint
+  year: 2026
